@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<title>Shevanti Family Clinic, Kothrud, Pune (demo website)</title>
+<meta name="description" content="Demo website for a fictional family doctor's clinic in Kothrud, Pune: timings, booking, services, the doctor's registration and a rate list in English, Marathi and Hindi.">
+<meta property="og:title" content="Shevanti Family Clinic, Kothrud (demo website)">
+<meta property="og:description" content="A demo clinic website: booking, timings, services and a rate list in English, Marathi and Hindi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%232f5d50'/%3E%3Cpath d='M20 11v18M11 20h18' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/mukta-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/tiro-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<noscript><style>.js-only{display:none!important}</style></noscript>
+</head>
+<body>
+
+<div class="demo-bar" role="note">
+  <p><strong>Demo website.</strong> This clinic, its doctor, rates and phone number are made up. <a href="#about-demo">Want one for your clinic?</a></p>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Shevanti Family Clinic, home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12"/><path d="M20 11v18M11 20h18" stroke-width="4" stroke-linecap="round"/></svg><span class="brand-name"><span data-l="en">Shevanti Family Clinic</span><span data-l="mr" lang="mr">शेवंती फॅमिली क्लिनिक</span><span data-l="hi" lang="hi">शेवंती फ़ैमिली क्लिनिक</span></span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#services"><span data-l="en">Services</span><span data-l="mr" lang="mr">सेवा</span><span data-l="hi" lang="hi">सेवाएँ</span></a>
+      <a href="#doctor"><span data-l="en">Doctor</span><span data-l="mr" lang="mr">डॉक्टर</span><span data-l="hi" lang="hi">डॉक्टर</span></a>
+      <a href="#rates"><span data-l="en">Rate list</span><span data-l="mr" lang="mr">दरपत्रक</span><span data-l="hi" lang="hi">दर सूची</span></a>
+      <a href="#visit"><span data-l="en">Visit</span><span data-l="mr" lang="mr">भेट</span><span data-l="hi" lang="hi">पता और समय</span></a>
+      <a href="#faq"><span data-l="en">Questions</span><span data-l="mr" lang="mr">प्रश्न</span><span data-l="hi" lang="hi">सवाल</span></a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang js-only" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="mr" lang="mr" class="sys" aria-pressed="false">मराठी</button>
+        <button type="button" data-set-lang="hi" lang="hi" class="sys" aria-pressed="false">हिन्दी</button>
+      </div>
+      <a class="btn btn-primary btn-sm header-book" href="#book"><span data-l="en">Book a visit</span><span data-l="mr" lang="mr">वेळ घ्या</span><span data-l="hi" lang="hi">समय लें</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"><img src="images/hero-1448.webp" srcset="images/hero-800.webp 800w, images/hero-1448.webp 1448w" sizes="100vw" alt="" loading="eager" decoding="async" fetchpriority="high"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="status js-only" id="open-status"><span class="dot" aria-hidden="true"></span><span class="status-text"></span></p>
+        <h1><span data-l="en">Your family doctor <em>in Kothrud.</em></span><span data-l="mr" lang="mr">कोथरूडमधील तुमचे फॅमिली डॉक्टर.</span><span data-l="hi" lang="hi">कोथरूड में आपके फ़ैमिली डॉक्टर।</span></h1>
+        <p class="lead"><span data-l="en">Dr. Mrunal Ketkar sees adults and children for everyday illness, diabetes and blood pressure care, vaccinations and health check-ups.</span><span data-l="mr" lang="mr">डॉ. मृणाल केतकर मोठ्यांना आणि मुलांना रोजचे आजार, मधुमेह आणि रक्तदाब, लसीकरण आणि आरोग्य तपासणीसाठी तपासतात.</span><span data-l="hi" lang="hi">डॉ. मृणाल केतकर बड़ों और बच्चों को रोज़मर्रा की बीमारियों, डायबिटीज़ और ब्लड प्रेशर, टीकाकरण और हेल्थ चेक-अप के लिए देखती हैं।</span></p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#book"><span data-l="en">Book a visit</span><span data-l="mr" lang="mr">भेटीची वेळ घ्या</span><span data-l="hi" lang="hi">मिलने का समय लें</span></a>
+          <a class="btn btn-ghost" href="#call" data-demo="call"><span data-l="en">Call</span><span data-l="mr" lang="mr">फोन करा</span><span data-l="hi" lang="hi">कॉल करें</span> 020 0000 0000</a>
+        </div>
+        <dl class="facts">
+          <div><dt><span data-l="en">Today</span><span data-l="mr" lang="mr">आज</span><span data-l="hi" lang="hi">आज</span></dt><dd id="today-hours"><span class="range" data-range="morning">10:00 to 13:30</span>, <span class="range" data-range="evening">17:30 to 21:00</span></dd></div>
+          <div><dt><span data-l="en">Consultation</span><span data-l="mr" lang="mr">सल्ला शुल्क</span><span data-l="hi" lang="hi">परामर्श शुल्क</span></dt><dd>₹400 <span class="tag"><span data-l="en">sample</span><span data-l="mr" lang="mr">नमुना</span><span data-l="hi" lang="hi">नमूना</span></span></dd></div>
+          <div><dt><span data-l="en">Where</span><span data-l="mr" lang="mr">पत्ता</span><span data-l="hi" lang="hi">पता</span></dt><dd><span data-l="en">Karve Road, Kothrud</span><span data-l="mr" lang="mr">कर्वे रस्ता, कोथरूड</span><span data-l="hi" lang="hi">कर्वे रोड, कोथरूड</span></dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="wrap book-wrap" id="book">
+      <form class="book-card" id="book-form" novalidate>
+        <div class="book-head">
+          <h2 id="book-title"><span data-l="en">Request a time</span><span data-l="mr" lang="mr">वेळेची विनंती</span><span data-l="hi" lang="hi">समय का अनुरोध</span></h2>
+          <p class="muted"><span data-l="en">Pick a day and session. Your request goes to the clinic on WhatsApp, and the reception confirms a time.</span><span data-l="mr" lang="mr">दिवस आणि वेळ निवडा. तुमची विनंती व्हॉट्सॲपवर दवाखान्याकडे जाईल आणि स्वागत कक्ष वेळ कळवेल.</span><span data-l="hi" lang="hi">दिन और समय चुनें। आपका अनुरोध व्हॉट्सऐप पर क्लिनिक को जाएगा और रिसेप्शन समय की पुष्टि करेगा।</span></p>
+        </div>
+        <fieldset class="field">
+          <legend><span data-l="en">Day</span><span data-l="mr" lang="mr">दिवस</span><span data-l="hi" lang="hi">दिन</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="day" value="0" checked><span><span data-l="en">Today</span><span data-l="mr" lang="mr">आज</span><span data-l="hi" lang="hi">आज</span></span></label>
+            <label class="chip"><input type="radio" name="day" value="1"><span><span data-l="en">Tomorrow</span><span data-l="mr" lang="mr">उद्या</span><span data-l="hi" lang="hi">कल</span></span></label>
+            <label class="chip"><input type="radio" name="day" value="2"><span><span class="day-label"><span data-l="en">Day after</span><span data-l="mr" lang="mr">परवा</span><span data-l="hi" lang="hi">परसों</span></span></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="field">
+          <legend><span data-l="en">Session</span><span data-l="mr" lang="mr">वेळ</span><span data-l="hi" lang="hi">समय</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="session" value="morning" checked><span><span data-l="en">Morning</span><span data-l="mr" lang="mr">सकाळ</span><span data-l="hi" lang="hi">सुबह</span> <small><span class="range" data-range="morning">10:00 to 13:30</span></small></span></label>
+            <label class="chip"><input type="radio" name="session" value="evening"><span><span data-l="en">Evening</span><span data-l="mr" lang="mr">संध्याकाळ</span><span data-l="hi" lang="hi">शाम</span> <small><span class="range" data-range="evening">17:30 to 21:00</span></small></span></label>
+          </div>
+        </fieldset>
+        <label class="field text-field">
+          <span class="label"><span data-l="en">Your name</span><span data-l="mr" lang="mr">तुमचे नाव</span><span data-l="hi" lang="hi">आपका नाम</span></span>
+          <input type="text" name="name" autocomplete="name" maxlength="60" required>
+        </label>
+        <div class="book-submit">
+          <button type="submit" class="btn btn-primary"><span data-l="en">Send on WhatsApp</span><span data-l="mr" lang="mr">व्हॉट्सॲपवर पाठवा</span><span data-l="hi" lang="hi">व्हॉट्सऐप पर भेजें</span></button>
+        </div>
+        <p class="form-error" id="book-error" role="alert" hidden><span data-l="en">Please write your name so the clinic knows who is coming.</span><span data-l="mr" lang="mr">कृपया तुमचे नाव लिहा, म्हणजे दवाखान्याला कळेल कोण येणार आहे.</span><span data-l="hi" lang="hi">कृपया अपना नाम लिखें, ताकि क्लिनिक को पता रहे कि कौन आ रहा है।</span></p>
+        <div class="demo-note" id="demo-note" hidden tabindex="-1">
+          <p class="demo-note-title"><span data-l="en">This is a demo, so nothing was sent.</span><span data-l="mr" lang="mr">हा डेमो आहे, त्यामुळे काहीही पाठवले गेले नाही.</span><span data-l="hi" lang="hi">यह डेमो है, इसलिए कुछ भी नहीं भेजा गया।</span></p>
+          <p class="demo-note-body" id="demo-note-body"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-intro">
+        <h2 id="services-title"><span data-l="en">What Dr. Ketkar sees patients for</span><span data-l="mr" lang="mr">डॉ. केतकर कशासाठी तपासतात</span><span data-l="hi" lang="hi">डॉ. केतकर किन बातों के लिए देखती हैं</span></h2>
+        <p class="muted"><span data-l="en">A family doctor is your first stop for most health concerns. If you need a specialist, you leave with a referral.</span><span data-l="mr" lang="mr">बहुतेक आरोग्य तक्रारींसाठी फॅमिली डॉक्टर ही पहिली भेट असते. तज्ज्ञांची गरज असल्यास संदर्भपत्र दिले जाते.</span><span data-l="hi" lang="hi">ज़्यादातर स्वास्थ्य समस्याओं के लिए फ़ैमिली डॉक्टर पहला पड़ाव है। विशेषज्ञ की ज़रूरत हो तो रेफ़रल दिया जाता है।</span></p>
+      </div>
+      <ul class="services">
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 1 1 4 0Z"/><path d="M12 14v3"/></svg><h3><span data-l="en">Everyday illness</span><span data-l="mr" lang="mr">रोजचे आजार</span><span data-l="hi" lang="hi">रोज़मर्रा की बीमारियाँ</span></h3><p><span data-l="en">Fever, cough, cold, stomach upsets, infections, body aches and allergies, for adults and children.</span><span data-l="mr" lang="mr">ताप, खोकला, सर्दी, पोटाचे त्रास, संसर्ग, अंगदुखी आणि ॲलर्जी, मोठ्यांसाठी आणि मुलांसाठी.</span><span data-l="hi" lang="hi">बुखार, खाँसी, ज़ुकाम, पेट की तकलीफ़, संक्रमण, बदन दर्द और एलर्जी, बड़ों और बच्चों के लिए।</span></p></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg><h3><span data-l="en">Diabetes and blood pressure</span><span data-l="mr" lang="mr">मधुमेह आणि रक्तदाब</span><span data-l="hi" lang="hi">डायबिटीज़ और ब्लड प्रेशर</span></h3><p><span data-l="en">Regular check-ups, medicine adjustments and test schedules for long-term conditions. Each visit is recorded in your file.</span><span data-l="mr" lang="mr">दीर्घकालीन आजारांसाठी नियमित तपासणी, औषधांचा आढावा आणि चाचण्यांचे वेळापत्रक. प्रत्येक भेटीची नोंद तुमच्या फाइलमध्ये ठेवली जाते.</span><span data-l="hi" lang="hi">लंबी बीमारियों के लिए नियमित जाँच, दवाओं की समीक्षा और जाँचों का शेड्यूल। हर विज़िट का रिकॉर्ड आपकी फ़ाइल में रखा जाता है।</span></p></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5"/><path d="m9 13 2 2 4-4"/></svg><h3><span data-l="en">Health check-ups</span><span data-l="mr" lang="mr">आरोग्य तपासणी</span><span data-l="hi" lang="hi">हेल्थ चेक-अप</span></h3><p><span data-l="en">A routine check-up with a physical examination. Blood samples for lab tests are collected at the clinic on weekday mornings.</span><span data-l="mr" lang="mr">शारीरिक तपासणीसह नियमित आरोग्य तपासणी. प्रयोगशाळा चाचण्यांसाठी रक्ताचे नमुने आठवड्याच्या दिवशी सकाळी दवाखान्यात घेतले जातात.</span><span data-l="hi" lang="hi">शारीरिक जाँच के साथ नियमित हेल्थ चेक-अप। लैब टेस्ट के लिए खून के नमूने हफ़्ते के दिनों में सुबह क्लिनिक में लिए जाते हैं।</span></p></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m17 3 4 4"/><path d="m19 5-9.5 9.5"/><path d="m14 6 4 4"/><path d="M8 12l4 4-5 5H3v-4l5-5Z"/></svg><h3><span data-l="en">Vaccinations</span><span data-l="mr" lang="mr">लसीकरण</span><span data-l="hi" lang="hi">टीकाकरण</span></h3><p><span data-l="en">Adult vaccines such as flu, tetanus and hepatitis B, and catch-up doses for children. Bring your vaccination card.</span><span data-l="mr" lang="mr">फ्लू, धनुर्वात आणि हिपॅटायटिस बी सारख्या मोठ्यांच्या लसी, आणि मुलांचे राहिलेले डोस. लसीकरण कार्ड सोबत आणा.</span><span data-l="hi" lang="hi">फ्लू, टिटनेस और हेपेटाइटिस बी जैसे बड़ों के टीके, और बच्चों की छूटी हुई खुराकें। टीकाकरण कार्ड साथ लाएँ।</span></p></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M10.5 10.5h.01M13.5 13.5h.01M10.5 13.5h.01M13.5 10.5h.01"/></svg><h3><span data-l="en">Minor procedures</span><span data-l="mr" lang="mr">छोट्या प्रक्रिया</span><span data-l="hi" lang="hi">छोटी प्रक्रियाएँ</span></h3><p><span data-l="en">Wound dressing, stitches for small cuts, injections, nebulisation and ECG.</span><span data-l="mr" lang="mr">जखमेचे ड्रेसिंग, लहान जखमांना टाके, इंजेक्शन, नेब्युलायझेशन आणि ईसीजी.</span><span data-l="hi" lang="hi">घाव की ड्रेसिंग, छोटे कट पर टाँके, इंजेक्शन, नेबुलाइज़ेशन और ईसीजी।</span></p></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><h3><span data-l="en">Certificates</span><span data-l="mr" lang="mr">प्रमाणपत्रे</span><span data-l="hi" lang="hi">प्रमाणपत्र</span></h3><p><span data-l="en">Medical certificates for leave, and fitness certificates for work, school or sports, after an examination.</span><span data-l="mr" lang="mr">तपासणीनंतर रजेसाठी वैद्यकीय प्रमाणपत्र, आणि नोकरी, शाळा किंवा खेळांसाठी फिटनेस प्रमाणपत्र.</span><span data-l="hi" lang="hi">जाँच के बाद छुट्टी के लिए मेडिकल प्रमाणपत्र, और नौकरी, स्कूल या खेल के लिए फिटनेस प्रमाणपत्र।</span></p></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M12 13v4M10 15h4"/></svg><h3><span data-l="en">Home visits</span><span data-l="mr" lang="mr">घरी भेट</span><span data-l="hi" lang="hi">घर पर विज़िट</span></h3><p><span data-l="en">For elderly or bedridden patients within Kothrud, booked ahead, on weekday afternoons.</span><span data-l="mr" lang="mr">कोथरूडमधील वृद्ध किंवा अंथरुणाला खिळलेल्या रुग्णांसाठी, आधी वेळ ठरवून, आठवड्याच्या दिवशी दुपारी.</span><span data-l="hi" lang="hi">कोथरूड में बुज़ुर्ग या बिस्तर पर रहने वाले मरीज़ों के लिए, पहले से समय तय करके, हफ़्ते के दिनों में दोपहर में।</span></p></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12"/><path d="m13 7 5 5-5 5"/><path d="M5 5v14"/></svg><h3><span data-l="en">Referrals</span><span data-l="mr" lang="mr">तज्ज्ञांकडे संदर्भ</span><span data-l="hi" lang="hi">विशेषज्ञ के पास रेफ़रल</span></h3><p><span data-l="en">When you need a specialist or a hospital, a referral letter with your history and reports.</span><span data-l="mr" lang="mr">तज्ज्ञ डॉक्टर किंवा रुग्णालयाची गरज असल्यास, तुमचा इतिहास आणि अहवालांसह संदर्भपत्र.</span><span data-l="hi" lang="hi">विशेषज्ञ या अस्पताल की ज़रूरत हो तो आपकी हिस्ट्री और रिपोर्ट के साथ रेफ़रल पत्र।</span></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="band-title">
+    <div class="band-bg" aria-hidden="true"><img src="images/clinic-1942.webp" srcset="images/clinic-900.webp 900w, images/clinic-1942.webp 1942w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>
+    <div class="wrap">
+      <div class="band-card">
+        <h2 id="band-title"><span data-l="en">Open six days a week</span><span data-l="mr" lang="mr">आठवड्यातून सहा दिवस सुरू</span><span data-l="hi" lang="hi">हफ़्ते में छह दिन खुला</span></h2>
+        <p><span data-l="en">Monday to Saturday, mornings <span class="range" data-range="morning">10:00 to 13:30</span> and evenings <span class="range" data-range="evening">17:30 to 21:00</span>. Walk in, or book a time to wait less.</span><span data-l="mr" lang="mr">सोमवार ते शनिवार, सकाळी <span class="range" data-range="morning">10:00 to 13:30</span> आणि संध्याकाळी <span class="range" data-range="evening">17:30 to 21:00</span>. थेट या, किंवा कमी थांबण्यासाठी वेळ घ्या.</span><span data-l="hi" lang="hi">सोमवार से शनिवार, सुबह <span class="range" data-range="morning">10:00 to 13:30</span> और शाम <span class="range" data-range="evening">17:30 to 21:00</span>। सीधे आइए, या कम इंतज़ार के लिए समय लीजिए।</span></p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#book"><span data-l="en">Book a visit</span><span data-l="mr" lang="mr">भेटीची वेळ घ्या</span><span data-l="hi" lang="hi">मिलने का समय लें</span></a>
+          <a class="btn btn-ghost" href="#visit"><span data-l="en">Timings and address</span><span data-l="mr" lang="mr">वेळ आणि पत्ता</span><span data-l="hi" lang="hi">समय और पता</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="doctor" aria-labelledby="doctor-title">
+    <div class="wrap doctor-grid">
+      <div class="media doctor-media"><img src="images/doctor-1000.webp" srcset="images/doctor-600.webp 600w, images/doctor-1000.webp 1000w" sizes="(min-width: 960px) 420px, 100vw" alt="Dr. Mrunal Ketkar in her consulting room" width="1000" height="1250" loading="lazy" decoding="async"></div>
+      <div class="doctor-copy">
+        <h2 id="doctor-title"><span data-l="en">Dr. Mrunal Ketkar</span><span data-l="mr" lang="mr">डॉ. मृणाल केतकर</span><span data-l="hi" lang="hi">डॉ. मृणाल केतकर</span></h2>
+        <p class="lead"><span data-l="en">Family physician. MBBS, MD (General Medicine).</span><span data-l="mr" lang="mr">फॅमिली फिजिशियन. MBBS, MD (जनरल मेडिसिन).</span><span data-l="hi" lang="hi">फ़ैमिली फ़िज़िशियन। MBBS, MD (जनरल मेडिसिन)।</span></p>
+        <dl class="details">
+          <div><dt><span data-l="en">Registration</span><span data-l="mr" lang="mr">नोंदणी</span><span data-l="hi" lang="hi">पंजीकरण</span></dt><dd>MMC 2014/06/0000 <span class="tag"><span data-l="en">sample</span><span data-l="mr" lang="mr">नमुना</span><span data-l="hi" lang="hi">नमूना</span></span></dd></div>
+          <div><dt><span data-l="en">Council</span><span data-l="mr" lang="mr">परिषद</span><span data-l="hi" lang="hi">परिषद</span></dt><dd><span data-l="en">Maharashtra Medical Council</span><span data-l="mr" lang="mr">महाराष्ट्र वैद्यकीय परिषद</span><span data-l="hi" lang="hi">महाराष्ट्र मेडिकल काउंसिल</span></dd></div>
+          <div><dt><span data-l="en">Languages</span><span data-l="mr" lang="mr">भाषा</span><span data-l="hi" lang="hi">भाषाएँ</span></dt><dd><span data-l="en">Marathi, Hindi, English</span><span data-l="mr" lang="mr">मराठी, हिंदी, इंग्रजी</span><span data-l="hi" lang="hi">मराठी, हिंदी, अंग्रेज़ी</span></dd></div>
+          <div><dt><span data-l="en">In Kothrud since</span><span data-l="mr" lang="mr">कोथरूडमध्ये</span><span data-l="hi" lang="hi">कोथरूड में</span></dt><dd><span data-l="en">2014</span><span data-l="mr" lang="mr">2014 पासून</span><span data-l="hi" lang="hi">2014 से</span> <span class="tag"><span data-l="en">sample</span><span data-l="mr" lang="mr">नमुना</span><span data-l="hi" lang="hi">नमूना</span></span></dd></div>
+        </dl>
+        <p><span data-l="en">Dr. Ketkar keeps a file for every patient, so a visit for a cough also catches an overdue blood pressure check. Prescriptions are printed, with each medicine's dose and timing written out.</span><span data-l="mr" lang="mr">डॉ. केतकर प्रत्येक रुग्णाची फाइल ठेवतात, त्यामुळे खोकल्यासाठी आलेल्या भेटीतही राहिलेली रक्तदाब तपासणी लक्षात येते. प्रिस्क्रिप्शन छापील असते, आणि प्रत्येक औषधाचा डोस आणि वेळ लिहिलेली असते.</span><span data-l="hi" lang="hi">डॉ. केतकर हर मरीज़ की फ़ाइल रखती हैं, इसलिए खाँसी के लिए आई विज़िट में भी छूटी हुई ब्लड प्रेशर जाँच पकड़ में आ जाती है। प्रिस्क्रिप्शन छपा हुआ होता है, जिसमें हर दवा की खुराक और समय लिखा होता है।</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-stone" id="rates" aria-labelledby="rates-title">
+    <div class="wrap rates-grid">
+      <div class="section-intro">
+        <h2 id="rates-title"><span data-l="en">Rate list</span><span data-l="mr" lang="mr">दरपत्रक</span><span data-l="hi" lang="hi">दर सूची</span></h2>
+        <p class="muted"><span data-l="en">Charges for each service, in English, Marathi and Hindi. Medicines and lab tests are charged separately.</span><span data-l="mr" lang="mr">प्रत्येक सेवेचे शुल्क, इंग्रजी, मराठी आणि हिंदीत. औषधे आणि लॅब चाचण्यांचे शुल्क वेगळे.</span><span data-l="hi" lang="hi">हर सेवा का शुल्क, अंग्रेज़ी, मराठी और हिंदी में। दवाइयों और लैब टेस्ट का शुल्क अलग है।</span></p>
+        <div class="lang lang-inline js-only" role="group" aria-label="Rate list language">
+          <button type="button" data-set-lang="en" aria-pressed="true">English</button>
+          <button type="button" data-set-lang="mr" lang="mr" class="sys" aria-pressed="false">मराठी</button>
+          <button type="button" data-set-lang="hi" lang="hi" class="sys" aria-pressed="false">हिन्दी</button>
+        </div>
+      </div>
+      <div class="rate-card">
+        <table>
+          <thead><tr><th scope="col"><span data-l="en">Service</span><span data-l="mr" lang="mr">सेवा</span><span data-l="hi" lang="hi">सेवा</span></th><th scope="col" class="num"><span data-l="en">Rate (₹)</span><span data-l="mr" lang="mr">दर (₹)</span><span data-l="hi" lang="hi">दर (₹)</span></th></tr></thead>
+          <tbody>
+            <tr><td><span data-l="en">Consultation</span><span data-l="mr" lang="mr">सल्ला</span><span data-l="hi" lang="hi">परामर्श</span></td><td class="num">400</td></tr>
+            <tr><td><span data-l="en">Follow-up visit within 7 days</span><span data-l="mr" lang="mr">7 दिवसांच्या आत पुन्हा तपासणी</span><span data-l="hi" lang="hi">7 दिनों के भीतर फ़ॉलो-अप</span></td><td class="num">200</td></tr>
+            <tr><td><span data-l="en">Home visit, within Kothrud</span><span data-l="mr" lang="mr">घरी भेट, कोथरूड परिसरात</span><span data-l="hi" lang="hi">घर पर विज़िट, कोथरूड क्षेत्र में</span></td><td class="num">1,000</td></tr>
+            <tr><td><span data-l="en">ECG</span><span data-l="mr" lang="mr">ईसीजी</span><span data-l="hi" lang="hi">ईसीजी</span></td><td class="num">300</td></tr>
+            <tr><td><span data-l="en">Nebulisation</span><span data-l="mr" lang="mr">नेब्युलायझेशन</span><span data-l="hi" lang="hi">नेबुलाइज़ेशन</span></td><td class="num">200</td></tr>
+            <tr><td><span data-l="en">Blood sugar test, finger prick</span><span data-l="mr" lang="mr">रक्तशर्करा तपासणी, बोटातून</span><span data-l="hi" lang="hi">ब्लड शुगर जाँच, उंगली से</span></td><td class="num">50</td></tr>
+            <tr><td><span data-l="en">Dressing, small wound</span><span data-l="mr" lang="mr">ड्रेसिंग, लहान जखम</span><span data-l="hi" lang="hi">ड्रेसिंग, छोटा घाव</span></td><td class="num">150</td></tr>
+            <tr><td><span data-l="en">Injection, giving only (medicine extra)</span><span data-l="mr" lang="mr">इंजेक्शन देणे (औषध वेगळे)</span><span data-l="hi" lang="hi">इंजेक्शन लगाना (दवा अलग)</span></td><td class="num">100</td></tr>
+            <tr><td><span data-l="en">Medical or fitness certificate</span><span data-l="mr" lang="mr">वैद्यकीय किंवा फिटनेस प्रमाणपत्र</span><span data-l="hi" lang="hi">मेडिकल या फ़िटनेस प्रमाणपत्र</span></td><td class="num">300</td></tr>
+          </tbody>
+        </table>
+        <p class="rate-foot"><span data-l="en">Rates last updated</span><span data-l="mr" lang="mr">दर शेवटचे अद्ययावत</span><span data-l="hi" lang="hi">दरें अंतिम बार अपडेट</span>: <span data-l="en">1 Dec 2026</span><span data-l="mr" lang="mr">1 डिसेंबर 2026</span><span data-l="hi" lang="hi">1 दिसंबर 2026</span> <span class="tag"><span data-l="en">sample rates</span><span data-l="mr" lang="mr">नमुना दर</span><span data-l="hi" lang="hi">नमूना दरें</span></span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="section-intro">
+        <h2 id="visit-title"><span data-l="en">Plan your visit</span><span data-l="mr" lang="mr">भेटीचे नियोजन</span><span data-l="hi" lang="hi">विज़िट की तैयारी</span></h2>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-col">
+          <h3><span data-l="en">Timings</span><span data-l="mr" lang="mr">वेळापत्रक</span><span data-l="hi" lang="hi">समय</span></h3>
+          <table class="hours">
+            <tbody>
+              <tr data-day="1"><th scope="row"><span data-l="en">Monday</span><span data-l="mr" lang="mr">सोमवार</span><span data-l="hi" lang="hi">सोमवार</span></th><td><span class="range" data-range="morning">10:00 to 13:30</span></td><td><span class="range" data-range="evening">17:30 to 21:00</span></td></tr>
+              <tr data-day="2"><th scope="row"><span data-l="en">Tuesday</span><span data-l="mr" lang="mr">मंगळवार</span><span data-l="hi" lang="hi">मंगलवार</span></th><td><span class="range" data-range="morning">10:00 to 13:30</span></td><td><span class="range" data-range="evening">17:30 to 21:00</span></td></tr>
+              <tr data-day="3"><th scope="row"><span data-l="en">Wednesday</span><span data-l="mr" lang="mr">बुधवार</span><span data-l="hi" lang="hi">बुधवार</span></th><td><span class="range" data-range="morning">10:00 to 13:30</span></td><td><span class="range" data-range="evening">17:30 to 21:00</span></td></tr>
+              <tr data-day="4"><th scope="row"><span data-l="en">Thursday</span><span data-l="mr" lang="mr">गुरुवार</span><span data-l="hi" lang="hi">गुरुवार</span></th><td><span class="range" data-range="morning">10:00 to 13:30</span></td><td><span class="range" data-range="evening">17:30 to 21:00</span></td></tr>
+              <tr data-day="5"><th scope="row"><span data-l="en">Friday</span><span data-l="mr" lang="mr">शुक्रवार</span><span data-l="hi" lang="hi">शुक्रवार</span></th><td><span class="range" data-range="morning">10:00 to 13:30</span></td><td><span class="range" data-range="evening">17:30 to 21:00</span></td></tr>
+              <tr data-day="6"><th scope="row"><span data-l="en">Saturday</span><span data-l="mr" lang="mr">शनिवार</span><span data-l="hi" lang="hi">शनिवार</span></th><td><span class="range" data-range="morning">10:00 to 13:30</span></td><td><span class="range" data-range="evening">17:30 to 21:00</span></td></tr>
+              <tr data-day="0" class="closed"><th scope="row"><span data-l="en">Sunday</span><span data-l="mr" lang="mr">रविवार</span><span data-l="hi" lang="hi">रविवार</span></th><td colspan="2"><span data-l="en">Closed</span><span data-l="mr" lang="mr">बंद</span><span data-l="hi" lang="hi">बंद</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="visit-col">
+          <h3><span data-l="en">Address</span><span data-l="mr" lang="mr">पत्ता</span><span data-l="hi" lang="hi">पता</span></h3>
+          <address><span data-l="en">Shop 4, ground floor, Karve Road, Kothrud, Pune 411038</span><span data-l="mr" lang="mr">दुकान 4, तळमजला, कर्वे रस्ता, कोथरूड, पुणे 411038</span><span data-l="hi" lang="hi">दुकान 4, भूतल, कर्वे रोड, कोथरूड, पुणे 411038</span> <span class="tag"><span data-l="en">sample</span><span data-l="mr" lang="mr">नमुना</span><span data-l="hi" lang="hi">नमूना</span></span></address>
+          <ul class="plain">
+            <li><span data-l="en">Two minutes' walk from Karve Putla, towards Paud Phata</span><span data-l="mr" lang="mr">कर्वे पुतळ्यापासून पौड फाट्याकडे दोन मिनिटे चालत</span><span data-l="hi" lang="hi">कर्वे पुतले से पौड फाटा की ओर दो मिनट पैदल</span></li>
+            <li><span data-l="en">Ground floor with a step-free entrance</span><span data-l="mr" lang="mr">तळमजला, पायऱ्या नसलेले प्रवेशद्वार</span><span data-l="hi" lang="hi">भूतल, बिना सीढ़ी का प्रवेश</span></li>
+            <li><span data-l="en">Two-wheeler parking in front of the building</span><span data-l="mr" lang="mr">इमारतीसमोर दुचाकी पार्किंग</span><span data-l="hi" lang="hi">इमारत के सामने दोपहिया पार्किंग</span></li>
+          </ul>
+          <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Karve+Putla%2C+Kothrud%2C+Pune" rel="noreferrer" target="_blank"><span data-l="en">Get directions</span><span data-l="mr" lang="mr">मार्ग पाहा</span><span data-l="hi" lang="hi">रास्ता देखें</span></a>
+        </div>
+        <div class="visit-col">
+          <h3><span data-l="en">What to bring</span><span data-l="mr" lang="mr">सोबत काय आणावे</span><span data-l="hi" lang="hi">साथ क्या लाएँ</span></h3>
+          <ul class="plain">
+            <li><span data-l="en">Earlier prescriptions and reports</span><span data-l="mr" lang="mr">आधीची प्रिस्क्रिप्शन आणि अहवाल</span><span data-l="hi" lang="hi">पुराने प्रिस्क्रिप्शन और रिपोर्ट</span></li>
+            <li><span data-l="en">A list of the medicines you take</span><span data-l="mr" lang="mr">तुम्ही घेत असलेल्या औषधांची यादी</span><span data-l="hi" lang="hi">आप जो दवाएँ लेते हैं उनकी सूची</span></li>
+            <li><span data-l="en">Your vaccination card, for vaccines</span><span data-l="mr" lang="mr">लसीसाठी लसीकरण कार्ड</span><span data-l="hi" lang="hi">टीके के लिए टीकाकरण कार्ड</span></li>
+          </ul>
+          <h3 class="sub"><span data-l="en">Payment</span><span data-l="mr" lang="mr">पैसे भरणे</span><span data-l="hi" lang="hi">भुगतान</span></h3>
+          <p><span data-l="en">Cash, UPI, and debit or credit cards.</span><span data-l="mr" lang="mr">रोख, UPI, आणि डेबिट किंवा क्रेडिट कार्ड.</span><span data-l="hi" lang="hi">नकद, UPI, और डेबिट या क्रेडिट कार्ड।</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-stone" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div class="section-intro">
+        <h2 id="faq-title"><span data-l="en">Common questions</span><span data-l="mr" lang="mr">नेहमीचे प्रश्न</span><span data-l="hi" lang="hi">आम सवाल</span></h2>
+        <p class="muted"><span data-l="en">Anything else, call the reception on</span><span data-l="mr" lang="mr">इतर काही असल्यास स्वागत कक्षाला फोन करा:</span><span data-l="hi" lang="hi">कुछ और पूछना हो तो रिसेप्शन पर कॉल करें:</span> 020 0000 0000.</p>
+      </div>
+      <div class="faq">
+        <details><summary><span data-l="en">Do I need an appointment?</span><span data-l="mr" lang="mr">वेळ घेणे आवश्यक आहे का?</span><span data-l="hi" lang="hi">क्या अपॉइंटमेंट ज़रूरी है?</span></summary><p><span data-l="en">No. Walk-in patients are seen in order of arrival. Booking a time shortens your wait, especially in the evening.</span><span data-l="mr" lang="mr">नाही. आलेल्या क्रमाने रुग्ण तपासले जातात. वेळ घेतल्यास, विशेषतः संध्याकाळी, कमी थांबावे लागते.</span><span data-l="hi" lang="hi">नहीं। आने के क्रम से मरीज़ देखे जाते हैं। समय लेने से इंतज़ार कम होता है, ख़ासकर शाम को।</span></p></details>
+        <details><summary><span data-l="en">Do you see children?</span><span data-l="mr" lang="mr">मुलांनाही तपासता का?</span><span data-l="hi" lang="hi">क्या बच्चों को भी देखते हैं?</span></summary><p><span data-l="en">Yes, children of all ages for common illness and catch-up vaccines. For newborns, Dr. Ketkar may refer you to a child specialist.</span><span data-l="mr" lang="mr">हो. सामान्य आजार आणि राहिलेल्या लसींसाठी सर्व वयोगटातील मुले. नवजात बाळांसाठी डॉ. केतकर बालरोगतज्ज्ञांकडे पाठवू शकतात.</span><span data-l="hi" lang="hi">हाँ, आम बीमारियों और छूटे टीकों के लिए हर उम्र के बच्चे। नवजात शिशुओं के लिए डॉ. केतकर बाल रोग विशेषज्ञ के पास भेज सकती हैं।</span></p></details>
+        <details><summary><span data-l="en">Can I get my prescription and reports on WhatsApp?</span><span data-l="mr" lang="mr">प्रिस्क्रिप्शन आणि अहवाल व्हॉट्सॲपवर मिळतील का?</span><span data-l="hi" lang="hi">क्या प्रिस्क्रिप्शन और रिपोर्ट व्हॉट्सऐप पर मिल सकती हैं?</span></summary><p><span data-l="en">Yes. Ask at the reception and they are sent to your WhatsApp number.</span><span data-l="mr" lang="mr">हो. स्वागत कक्षात सांगा, ते तुमच्या व्हॉट्सॲप नंबरवर पाठवले जातील.</span><span data-l="hi" lang="hi">हाँ। रिसेप्शन पर बताइए, वे आपके व्हॉट्सऐप नंबर पर भेज दी जाएँगी।</span></p></details>
+        <details><summary><span data-l="en">When do lab reports come back?</span><span data-l="mr" lang="mr">लॅब अहवाल कधी मिळतात?</span><span data-l="hi" lang="hi">लैब रिपोर्ट कब आती है?</span></summary><p><span data-l="en">Most blood test reports reach you on WhatsApp the next day. Some special tests take two to three days, and the reception tells you when you give the sample.</span><span data-l="mr" lang="mr">बहुतेक रक्त तपासणीचे अहवाल दुसऱ्या दिवशी व्हॉट्सॲपवर मिळतात. काही विशेष चाचण्यांना दोन ते तीन दिवस लागतात, नमुना देताना स्वागत कक्ष ते सांगेल.</span><span data-l="hi" lang="hi">ज़्यादातर ब्लड टेस्ट रिपोर्ट अगले दिन व्हॉट्सऐप पर मिल जाती हैं। कुछ खास जाँचों में दो से तीन दिन लगते हैं, नमूना देते समय रिसेप्शन बता देगा।</span></p></details>
+        <details><summary><span data-l="en">What should I do in an emergency?</span><span data-l="mr" lang="mr">आपत्कालीन परिस्थितीत काय करावे?</span><span data-l="hi" lang="hi">इमरजेंसी में क्या करें?</span></summary><p><span data-l="en">This is a clinic, not an emergency service. For chest pain, breathlessness, a severe injury or unconsciousness, call 108 or go to the nearest hospital.</span><span data-l="mr" lang="mr">हा दवाखाना आहे, आपत्कालीन सेवा नाही. छातीत दुखणे, श्वास घेण्यास त्रास, गंभीर इजा किंवा बेशुद्धी असल्यास 108 वर फोन करा किंवा जवळच्या रुग्णालयात जा.</span><span data-l="hi" lang="hi">यह क्लिनिक है, इमरजेंसी सेवा नहीं। सीने में दर्द, साँस की तकलीफ़, गंभीर चोट या बेहोशी हो तो 108 पर कॉल करें या नज़दीकी अस्पताल जाएँ।</span></p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="#top"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12"/><path d="M20 11v18M11 20h18" stroke-width="4" stroke-linecap="round"/></svg><span class="brand-name"><span data-l="en">Shevanti Family Clinic</span><span data-l="mr" lang="mr">शेवंती फॅमिली क्लिनिक</span><span data-l="hi" lang="hi">शेवंती फ़ैमिली क्लिनिक</span></span></a>
+      <p class="muted"><span data-l="en">Shop 4, ground floor, Karve Road, Kothrud, Pune 411038</span><span data-l="mr" lang="mr">दुकान 4, तळमजला, कर्वे रस्ता, कोथरूड, पुणे 411038</span><span data-l="hi" lang="hi">दुकान 4, भूतल, कर्वे रोड, कोथरूड, पुणे 411038</span><br>020 0000 0000</p>
+    </div>
+    <div class="footer-notes">
+      <p><span data-l="en">Dr. Mrunal Ketkar, MBBS, MD. Maharashtra Medical Council registration MMC 2014/06/0000.</span><span data-l="mr" lang="mr">डॉ. मृणाल केतकर, MBBS, MD. महाराष्ट्र वैद्यकीय परिषद नोंदणी MMC 2014/06/0000.</span><span data-l="hi" lang="hi">डॉ. मृणाल केतकर, MBBS, MD। महाराष्ट्र मेडिकल काउंसिल पंजीकरण MMC 2014/06/0000।</span></p>
+      <p><span data-l="en">Information on this site follows the National Medical Commission's guidelines on ethical advertising (2026). This site uses no cookies and no tracking.</span><span data-l="mr" lang="mr">या संकेतस्थळावरील माहिती राष्ट्रीय वैद्यकीय आयोगाच्या नैतिक जाहिरात मार्गदर्शक तत्त्वांनुसार (2026) आहे. हे संकेतस्थळ कुकीज किंवा ट्रॅकिंग वापरत नाही.</span><span data-l="hi" lang="hi">इस साइट की जानकारी राष्ट्रीय आयुर्विज्ञान आयोग के नैतिक विज्ञापन दिशानिर्देशों (2026) के अनुसार है। यह साइट कुकीज़ या ट्रैकिंग का उपयोग नहीं करती।</span></p>
+      <p><span data-l="en">Photos on this demo are AI-generated illustrations.</span><span data-l="mr" lang="mr">या डेमोवरील फोटो AI ने तयार केलेली चित्रे आहेत.</span><span data-l="hi" lang="hi">इस डेमो की तस्वीरें AI से बनाई गई हैं।</span></p>
+    </div>
+  </div>
+</footer>
+
+<aside class="about-demo" id="about-demo" aria-labelledby="about-title">
+  <div class="wrap about-inner">
+    <h2 id="about-title">Want a website like this for your clinic?</h2>
+    <p>I'm Yuvraj Darshankar. I build websites for clinics in Pune. This page is a demo for a clinic that doesn't exist. Your site would carry your own name, doctors, registration numbers, photos, timings and rates.</p>
+    <ul>
+      <li>A rate list in English, <span class="sys" lang="mr">मराठी</span> and <span class="sys" lang="hi">हिन्दी</span>, which you can update when your rates change.</li>
+      <li>Booking requests that arrive on your WhatsApp, plus a call button.</li>
+      <li>Wording written to the NMC's October 2026 guidelines on ethical advertising.</li>
+      <li>Quick to load on a basic phone and mobile data.</li>
+    </ul>
+    <p>Maharashtra's new Clinical Establishments Bill, once it takes effect, requires clinics to publish their rate list on their website. It has passed the Assembly but is not in force yet. <a href="https://prsindia.org/bills/state-legislative-briefs/the-maharashtra-clinical-establishments-registration-and-regulation-bill-2026" rel="noreferrer" target="_blank">Read the PRS summary of the Bill</a>.</p>
+    <p class="about-contact">Reply to my email, or write to <a href="mailto:yuvrajdarshankar@gmail.com?subject=Website%20for%20my%20clinic">yuvrajdarshankar@gmail.com</a>.</p>
+  </div>
+</aside>
+
+<div class="dock js-only" aria-label="Quick actions">
+  <a class="btn btn-ghost" href="#call" data-demo="call"><span data-l="en">Call</span><span data-l="mr" lang="mr">फोन करा</span><span data-l="hi" lang="hi">कॉल करें</span></a>
+  <a class="btn btn-primary" href="#book"><span data-l="en">Book a visit</span><span data-l="mr" lang="mr">वेळ घ्या</span><span data-l="hi" lang="hi">समय लें</span></a>
+</div>
+
+<script src="site.js" defer></script>
+</body>
+</html>
